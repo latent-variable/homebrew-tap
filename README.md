@@ -16,6 +16,12 @@ Needs macOS 14 or later on Apple Silicon.
 brew update && brew upgrade --cask yap
 ```
 
+If Homebrew refuses because the tap is untrusted, allow Yap once and upgrade again:
+
+```bash
+brew trust --cask latent-variable/tap/yap
+```
+
 ## Coming from Murmur?
 
 Yap replaces it, and Murmur no longer gets updates.

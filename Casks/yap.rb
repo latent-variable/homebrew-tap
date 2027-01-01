@@ -1,6 +1,6 @@
 cask "yap" do
-  version "0.12.0"
-  sha256 "3b6f1711cfedfe345a3bffb8eb85199a93706639ee48f868f064cea23a91368f"
+  version "0.12.1"
+  sha256 "f21d4f2e7735a09112d77ddf1cb8b10370f490a030a11ac7e86082c162b8db1c"
 
   url "https://github.com/latent-variable/Yap/releases/download/v#{version}/Yap-#{version}.dmg"
   name "Yap"
